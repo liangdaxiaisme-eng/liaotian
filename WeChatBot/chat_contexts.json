@@ -1,0 +1,20 @@
+{
+    "某科学的纪元之光": [
+        {
+            "role": "user",
+            "content": "[2025-11-25 Tuesday 19:58:54] 你好 "
+        },
+        {
+            "role": "assistant",
+            "content": "嘿\\今天过得怎么样呀\\我刚下课回来"
+        },
+        {
+            "role": "user",
+            "content": "[2025-11-25 Tuesday 19:59:40] 我今天没有课 "
+        },
+        {
+            "role": "assistant",
+            "content": "[tickle]\\好羡慕啊\\我上了一整天课\\现在好饿"
+        }
+    ]
+}
